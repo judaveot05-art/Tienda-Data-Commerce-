@@ -1,0 +1,17 @@
+[
+  { "id_producto": "PROD-01", "producto": "Teclado Mecánico 65%", "cantidad_existente": 28, "proveedor": "KeyForge Labs", "valor_compra": 42, "valor_venta": 75 },
+  { "id_producto": "PROD-02", "producto": "Mouse Inalámbrico Ultraligero", "cantidad_existente": 34, "proveedor": "ApexPeripherals", "valor_compra": 30, "valor_venta": 55 },
+  { "id_producto": "PROD-03", "producto": "Alfombrilla XL Antideslizante", "cantidad_existente": 6, "proveedor": "DeskCraft Co.", "valor_compra": 10, "valor_venta": 24 },
+  { "id_producto": "PROD-04", "producto": "Audífonos Over-Ear Studio", "cantidad_existente": 15, "proveedor": "SoundPulse", "valor_compra": 58, "valor_venta": 98 },
+  { "id_producto": "PROD-05", "producto": "Soporte Aluminio para Laptop", "cantidad_existente": 5, "proveedor": "DeskCraft Co.", "valor_compra": 18, "valor_venta": 36 },
+  { "id_producto": "PROD-06", "producto": "Hub USB-C 7 en 1", "cantidad_existente": 19, "proveedor": "ConnectCore", "valor_compra": 22, "valor_venta": 44 },
+  { "id_producto": "PROD-07", "producto": "Micrófono Cardioide USB", "cantidad_existente": 4, "proveedor": "SoundPulse", "valor_compra": 45, "valor_venta": 82 },
+  { "id_producto": "PROD-08", "producto": "Lámpara de Monitor LED", "cantidad_existente": 12, "proveedor": "LuminaTech", "valor_compra": 25, "valor_venta": 49 },
+  { "id_producto": "PROD-09", "producto": "Keycaps PBT Perfil Cherry", "cantidad_existente": 22, "proveedor": "KeyForge Labs", "valor_compra": 14, "valor_venta": 32 },
+  { "id_producto": "PROD-10", "producto": "Cable Coiled Aviator USB-C", "cantidad_existente": 7, "proveedor": "KeyForge Labs", "valor_compra": 11, "valor_venta": 26 },
+  { "id_producto": "PROD-11", "producto": "Reposamuñecas Ergonómico", "cantidad_existente": 18, "proveedor": "DeskCraft Co.", "valor_compra": 8, "valor_venta": 19 },
+  { "id_producto": "PROD-12", "producto": "Webcam Full HD 60fps", "cantidad_existente": 9, "proveedor": "LuminaTech", "valor_compra": 35, "valor_venta": 64 },
+  { "id_producto": "PROD-13", "producto": "Brazo Articulado para Monitor", "cantidad_existente": 3, "proveedor": "ConnectCore", "valor_compra": 40, "valor_venta": 78 },
+  { "id_producto": "PROD-14", "producto": "Kit Limpieza para Periféricos", "cantidad_existente": 30, "proveedor": "ApexPeripherals", "valor_compra": 4, "valor_venta": 12 },
+  { "id_producto": "PROD-15", "producto": "Base de Carga Magnética 3 en 1", "cantidad_existente": 11, "proveedor": "ConnectCore", "valor_compra": 27, "valor_venta": 52 }
+]

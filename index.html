@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kurogane Gear · Tienda Virtual</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Kurogane Gear</a>
+      <nav aria-label="Navegación principal" class="nav-links">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#campanas">Campañas</a>
+        <a href="admin.html" class="btn-outline">Dashboard Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Setup &amp; Periféricos · Campaña Noviembre</p>
+        <h1>Equipa tu espacio con precisión y estilo</h1>
+        <p class="hero-copy">
+          Explora nuestro catálogo curado de teclados, audio, iluminación y accesorios de escritorio
+          con disponibilidad verificada en tienda.
+        </p>
+        <a href="#catalogo" class="btn-primary">Ver productos destacados</a>
+      </div>
+    </section>
+
+    <section id="catalogo" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Catálogo disponible</h2>
+          <p>Stock actualizado desde <code>data/inventario.json</code></p>
+        </div>
+        <div id="catalogo-grid" class="catalog-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="campanas" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Campañas de email marketing</h2>
+          <p>Piezas HTML basadas en los hallazgos del último mes</p>
+        </div>
+        <div class="email-links">
+          <a href="emails/email-01.html" class="email-card">
+            <span class="badge">Email 01 · Producto Estrella</span>
+            <strong>El favorito de noviembre: Teclado Mecánico 65%</strong>
+            <span>Abrir plantilla HTML →</span>
+          </a>
+          <a href="emails/email-02.html" class="email-card">
+            <span class="badge">Email 02 · Popularidad</span>
+            <strong>Lo más pedido para renovar tu escritorio</strong>
+            <span>Abrir plantilla HTML →</span>
+          </a>
+          <a href="emails/email-03.html" class="email-card">
+            <span class="badge">Email 03 · Oportunidad</span>
+            <strong>Combina margen y estilo con tus periféricos</strong>
+            <span>Abrir plantilla HTML →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Kurogane Gear · Proyecto Data Commerce Challenge</p>
+      <a href="admin.html">Ir al panel administrativo</a>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

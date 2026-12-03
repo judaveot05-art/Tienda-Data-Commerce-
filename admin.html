@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Ejecutivo · Kurogane Gear</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Kurogane Gear · Admin</a>
+      <nav aria-label="Navegación administrativa" class="nav-links">
+        <a href="index.html" class="btn-outline">Ver Tienda</a>
+        <a href="#proyeccion">Estimación Semanal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <h1>Dashboard Ejecutivo · Noviembre 2026</h1>
+        <p>Métricas calculadas en tiempo real desde <code>ventas.json</code> e <code>inventario.json</code></p>
+      </div>
+
+      <div id="error-banner" class="error-banner" hidden role="alert"></div>
+
+      <section aria-label="Indicadores clave" class="kpi-grid" id="kpi-grid"></section>
+
+      <div class="dashboard-two-col">
+        <section aria-label="Top productos por ingresos" class="panel">
+          <h2>Top 5 productos por ingresos</h2>
+          <div id="top-ingresos-bars" class="bar-list"></div>
+        </section>
+
+        <section aria-label="Alerta de inventario bajo" class="panel">
+          <h2>Alerta de inventario bajo (≤ 7 u.)</h2>
+          <div id="low-stock-list" class="stock-list"></div>
+        </section>
+      </div>
+
+      <section aria-label="Utilidad y margen por producto" class="panel mt-24">
+        <h2>Utilidad y margen bruto por producto</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Unid. vendidas</th>
+                <th>Ingresos</th>
+                <th>Utilidad bruta</th>
+                <th>Margen</th>
+              </tr>
+            </thead>
+            <tbody id="margin-table-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="proyeccion" aria-label="Estimación simple de demanda" class="panel mt-24">
+        <h2>Estimación simple de demanda · Próxima semana (7 días)</h2>
+        <p class="helper-note">
+          Estimación simple basada en ritmo diario promedio del mes (<code>unidades_mes / 30 * 7</code>), no modelo predictivo avanzado.
+        </p>
+        <div id="forecast-bars" class="bar-list"></div>
+      </section>
+
+      <section aria-label="Resumen ejecutivo" class="insights-grid mt-24">
+        <article class="panel">
+          <h2>5 Hallazgos</h2>
+          <ul class="bullet-list">
+            <li>El Teclado Mecánico 65% lidera con $2,625 y 35 unidades vendidas.</li>
+            <li>La Alfombrilla XL alcanza 40 unidades, superando en volumen a los audífonos.</li>
+            <li>El Kit de Limpieza tiene 66.7% de margen; los Audífonos dejan $40 de utilidad/u.</li>
+            <li>Brazo Articulado (3 u.), Micrófono (4 u.), Soporte (5 u.) y Alfombrilla (6 u.) tienen stock crítico.</li>
+            <li>La última semana concentra un alto ritmo de pedidos diarios.</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h2>3 Insights</h2>
+          <ul class="bullet-list">
+            <li>Los accesorios de entrada impulsan tráfico recurrente hacia periféricos principales.</li>
+            <li>El margen porcentual alto requiere volumen o ticket para generar gran utilidad total.</li>
+            <li>La alta rotación de alfombrillas exige reponer antes de perder ventas rápidas.</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h2>3 Recomendaciones</h2>
+          <ul class="bullet-list">
+            <li>Reabastecer de inmediato los 4 productos con menor stock en inventario.</li>
+            <li>Crear combos de teclado + alfombrilla o keycaps para subir el ticket promedio.</li>
+            <li>Enviar campañas segmentadas según producto estrella, popularidad y oportunidad.</li>
+          </ul>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
